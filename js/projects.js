@@ -56,39 +56,6 @@ document.addEventListener("DOMContentLoaded", async () => {
         </div>`;
     };
 
-    const studies = [
-        {
-            type: "Visual Study",
-            title: "Personal Portfolio",
-            category: "Typography / Editorial Layout",
-            description: "산세리프 중심의 기존 화면에서 느낀 단조로움을 개선하기 위해 명조체, 비대칭 여백, 타이포그래피 위계를 탐색하고 포트폴리오의 시각적 표현을 다듬었습니다.",
-            image: "./img/portfolio_study_02.jpg",
-            alt: "개인 포트폴리오 디자인 개선 후 화면",
-            link: "https://app.notion.com/p/42206f4560de8196b2a9daaff6b45dfe",
-            linkLabel: "View Design Process"
-        },
-        {
-            type: "Development Study",
-            title: "Hospital CMS",
-            category: "PHP / MySQL / Gnuboard5",
-            description: "기존 HTML 병원 홈페이지에 그누보드5를 적용해 공지사항을 관리자 화면에서 관리할 수 있도록 구현했습니다. 낯선 기술을 학습하고 게시판 연동과 서버 배포 과정에서 발생한 오류를 해결한 과정을 정리했습니다.",
-            image: "./img/portfolio_study_01.jpg",
-            alt: "선수촌병원 게시판 CMS 연동 화면",
-            link: "https://app.notion.com/p/41506f4560de81439742d468bea0f03a",
-            linkLabel: "View Case Study"
-        },
-        {
-            type: "Design System Study",
-            title: "TEA&FLOW",
-            category: "Brand Analysis / Component Design",
-            description: "기존 브랜드의 디자인 규칙을 이해하기 위해 상품 카드의 타이포그래피, 간격과 정보 구조를 분석했습니다. 확인한 규칙을 바탕으로 재사용 가능한 컴포넌트를 제작하고 여러 상품에 적용했습니다.",
-            image: "./img/portfolio_study_03.jpg",
-            alt: "TEA&FLOW 상품 카드 구조 분석 및 컴포넌트 적용 화면",
-            link: "https://app.notion.com/p/42706f4560de81239160d81ae407bf17",
-            linkLabel: "View Design Study"
-        }
-    ];
-
     const renderStudy = (study, index) => `
         <details class="mini_study" name="mini_studies" ${index === 0 ? "open" : ""}>
             <summary class="mini_study_summary">
@@ -111,25 +78,19 @@ document.addEventListener("DOMContentLoaded", async () => {
         </details>`;
 
     try {
-        const response = await fetch("./data/projects.json", { cache: "no-cache" });
-        if (!response.ok) throw new Error(`JSON 응답 오류: ${response.status}`);
+        const loadJSON = async (path) => {
+            const response = await fetch(path, { cache: "no-cache" });
+            if (!response.ok) throw new Error(`JSON 응답 오류: ${path} (${response.status})`);
+            return response.json();
+        };
 
-        const projects = await response.json();
+        const [projects, studies] = await Promise.all([
+            loadJSON("./data/projects.json"),
+            loadJSON("./data/studies.json")
+        ]);
 
-        const order = [
-            "project_bingrae",
-            "project_hospital",
-            "project_tissot",
-            "project_jeep",
-            "project_innisfree"
-        ];
-
-        const orderedProjects = order
-            .map((id) => projects.find((project) => project.id === id))
-            .filter(Boolean);
-
-        const selectedProjects = orderedProjects.slice(0, 2);
-        const otherProjects = orderedProjects.slice(2);
+        const selectedProjects = projects.slice(0, 2);
+        const otherProjects = projects.slice(2);
 
         const menuItem = (project, number) => `
             <li>
