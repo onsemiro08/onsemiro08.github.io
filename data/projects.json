@@ -1,122 +1,96 @@
-        "src": "./img/tissot_visual_01.jpg",
-        "alt": "티쏘 메인"
+[
+  {
+    "id": "project_bingrae",
+    "menu": "Bingrae",
+    "images": [
+      {
+        "className": "Bingrae_visual_01",
+        "src": "./img/binggrae_visual_01.jpg",
+        "alt": "빙그레 메인 배너"
       },
       {
-        "className": "tissot_visual_02",
-        "src": "./img/tissot_visual_02.jpg",
-        "alt": "티쏘 상품 목록"
+        "className": "Bingrae_visual_02",
+        "src": "./img/binggrae_visual_02.jpg",
+        "alt": "빙그레 프로덕트"
       },
       {
-        "className": "tissot_visual_03",
-        "src": "./img/tissot_visual_03.jpg",
-        "alt": "티쏘 서비스"
+        "className": "Bingrae_visual_03",
+        "src": "./img/binggrae_visual_03.jpg",
+        "alt": "빙그레 뉴스"
       }
     ],
-    "title": "Tissot 리뉴얼",
-    "sub_title": "브랜드 소개 중심의 기존 사이트를 상품 탐색과 상세 정보 중심으로 재구성한 쇼핑몰",
+    "title": "빙그레 리뉴얼",
+    "sub_title": "제품을 쉽게 찾아볼 수 있도록 카테고리와 필터 중심으로 탐색 구조를 개선한 브랜드 웹사이트",
     "contribution": "기획, 디자인, 퍼블리싱 (100%)",
     "members": "1명",
     "period": "1주일",
-    "aiBreakdown": "레퍼런스 분석 및 코드 작성 보조",
+    "aiBreakdown": "메인 비주얼 이미지 생성, 레퍼런스 분석 및 코드 작성 보조",
     "skillLines": [
       "HTML, CSS, JavaScript,",
-      "Figma, ChatGPT"
+      "Figma, ChatGPT, Hailuo AI"
     ],
     "links": [
       {
         "label": "기획서 링크 :",
-        "url": "./pdf/tissot_proposal_plan.pdf"
+        "url": "./pdf/binggrae_proposal_plan.pdf"
       },
       {
         "label": "리뉴얼 사이트 링크 :",
-        "url": "./tissot/index.html"
+        "url": "./binggrae/index.html"
       }
     ]
   },
   {
-    "id": "project_jeep",
-    "menu": "Jeep",
+    "id": "project_hospital",
+    "menu": "Hospital",
     "images": [
       {
-        "className": "jeep_visual_01",
-        "src": "./img/jeep_visual_01.jpg",
-        "alt": "지프 그랜드 체로키 배너"
+        "className": "hospital_visual_01",
+        "src": "./img/hospital_visual_01.jpg",
+        "alt": "선수촌병원 리뉴얼 메인 화면"
       },
       {
-        "className": "jeep_visual_02",
-        "src": "./img/jeep_visual_02.jpg",
-        "alt": "지프 운전자 지원 기능"
+        "className": "hospital_visual_02",
+        "src": "./img/hospital_visual_02.jpg",
+        "alt": "선수촌병원 진료센터 및 이용 안내"
       },
       {
-        "className": "jeep_visual_03",
-        "src": "./img/jeep_visual_03.jpg",
-        "alt": "지프 주행 보조 시스템"
+        "className": "hospital_visual_03",
+        "src": "./img/hospital_visual_03.jpg",
+        "alt": "선수촌병원 게시판 CMS 연동"
       }
     ],
-    "title": "Jeep 리뉴얼",
-    "sub_title": "복잡한 기술과 안전 기능을 사용자가 이해하기 쉬운 흐름으로 정리한 브랜드 웹사이트",
-    "roles": [
-      {
-        "label": "기획 :",
-        "value": "기아 사이트 분석 자료 제작,",
-        "extraLines": [
-          "콘텐츠 방향 공동 논의"
-        ]
-      },
-      {
-        "label": "디자인 :",
-        "value": "Footer / Main News / Gallery / 안전·기술 서브 페이지"
-      },
-      {
-        "label": "퍼블리싱 :",
-        "value": "Footer / News / Gallery"
-      }
-    ],
-    "members": "4명",
-    "period": "2주일",
-    "aiBreakdown": "레퍼런스 분석 및 코드 작성 보조",
-    "skillLines": [
-      "HTML, CSS, JavaScript,",
-      "Figma, ChatGPT"
-    ],
-    "links": [
-      {
-        "label": "리뉴얼 사이트 링크 :",
-        "url": "https://www.ssamsweb.com/20261013/team_1/Jeep/index.html"
-      }
-    ]
-  },
-  {
-    "id": "project_innisfree",
-    "menu": "Innisfree",
-    "images": [
-      {
-        "className": "innisfree_visual_01",
-        "src": "./img/Innisfree_visual.png",
-        "alt": "이니스프리 그린티 수분 기획전 PC 디자인"
-      }
-    ],
-    "title": "INNISFREE 그린티 기획전",
-    "sub_title": "제품별 특징과 혜택을 한 화면에서 살펴볼 수 있도록 구성한 반응형 기획전",
+    "title": "선수촌병원 홈페이지 리뉴얼",
+    "sub_title": "진료 정보와 주요 서비스의 접근성을 고려해 화면 구성과 정보 배치를 개선한 병원 웹사이트",
     "contribution": "기획, 디자인, 퍼블리싱 (100%)",
     "members": "1명",
-    "period": "1주일",
-    "aiBreakdown": "레퍼런스 분석 및 코드 작성 보조",
+    "period": "3일",
+    "aiBreakdown": "메인 비주얼 이미지 생성, 레퍼런스 분석 및 코드 작성 보조",
     "skillLines": [
-      "HTML, CSS, JavaScript,",
-      "Figma, ChatGPT, Cafe24"
+      "Figma, HTML, CSS, jQuery",
+      "PHP, MySQL, Gnuboard5, FileZilla, ChatGPT"
     ],
     "links": [
       {
         "label": "기획서 링크 :",
-        "url": "https://onsemiro08.github.io/pdf/innisfree_Case_Study.pdf",
+        "url": "./pdf/Seonsuchon_Hospital_Redesign_Documentation.pdf",
         "target": "_blank"
       },
       {
-        "label": "기획전 사이트 링크 :",
-        "url": "https://kmh0125.cafe24.com/greentea.html",
+        "label": "기존 사이트 링크 :",
+        "url": "https://kmhux0728.free.je/",
+        "target": "_blank"
+      },
+      {
+        "label": "리뉴얼 사이트 링크 :",
+        "url": "https://kmhux0728.free.je/renewal/",
         "target": "_blank"
       }
     ]
-  }
-]
+  },
+  {
+    "id": "project_tissot",
+    "menu": "Tissot",
+    "images": [
+      {
+        "className": "tissot_visual_01",
