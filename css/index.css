@@ -50,7 +50,7 @@
     font-family: "Noto Serif KR", serif;
     font-size: 2.5rem;
     font-weight: 400;
-    margin-bottom: 18px;
+    margin-bottom: 1.125rem;
 }
 
 .about_name {
@@ -148,7 +148,7 @@
 }
 
 .project_subtitle {
-    font-size: 18px;
+    font-size: 1.125rem;
     line-height: 1.5;
     color: #666;
     margin-top: 10px;
@@ -175,7 +175,7 @@
 }
 
 .ai_info .ai_breakdown {
-    font-size: 18px;
+    font-size: 1.125rem;
     color:#666;
     font-weight: 400;
     line-height: 1.5;
