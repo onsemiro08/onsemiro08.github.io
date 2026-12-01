@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", async () => {
     const container = document.getElementById("projects_container");
     const menu = document.getElementById("project_menu");
@@ -28,7 +27,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                 ${textRow("인원 :", project.members)}
                 ${textRow("작업 기간 :", project.period)}`;
 
-        const breakdown = project.aiBreakdown ? `<p>${escapeHTML(project.aiBreakdown)}</p>` : "";
+        const breakdown = project.aiBreakdown ? `<p class="ai_breakdown">${escapeHTML(project.aiBreakdown)}</p>` : "";
         const skills = project.skillLines.map(escapeHTML).join("<br>\n                    ");
 
         const links = project.links.map((link) => {
@@ -45,7 +44,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                     ${project.sub_title ? `<p class="project_subtitle">${escapeHTML(project.sub_title)}</p>` : ""}
                     ${roleInfo}
                     <div class="ai_info">
-                        ${textRow("AI 사용 활용 :", project.ai)}
+                        <p><span>AI 활용 :</span></p>
                         ${breakdown}
                         <p><span>사용 스킬 :</span> ${skills}</p>
                     </div>
@@ -58,37 +57,37 @@ document.addEventListener("DOMContentLoaded", async () => {
     };
 
     const studies = [
-    {
-        type: "Visual Study",
-        title: "Personal Portfolio",
-        category: "Typography / Editorial Layout",
-        description: "산세리프 중심의 기존 화면에서 느낀 단조로움을 개선하기 위해 명조체, 비대칭 여백, 타이포그래피 위계를 탐색하고 포트폴리오의 시각적 표현을 다듬었습니다.",
-        image: "./img/portfolio_study_02.jpg",
-        alt: "개인 포트폴리오 디자인 개선 후 화면",
-        link: "https://app.notion.com/p/42206f4560de8196b2a9daaff6b45dfe",
-        linkLabel: "View Design Process"
-    },
-    {
-        type: "Development Study",
-        title: "Hospital CMS",
-        category: "PHP / MySQL / Gnuboard5",
-        description: "기존 HTML 병원 홈페이지에 그누보드5를 적용해 공지사항을 관리자 화면에서 관리할 수 있도록 구현했습니다. 낯선 기술을 학습하고 게시판 연동과 서버 배포 과정에서 발생한 오류를 해결한 과정을 정리했습니다.",
-        image: "./img/portfolio_study_01.jpg",
-        alt: "선수촌병원 게시판 CMS 연동 화면",
-        link: "https://app.notion.com/p/41506f4560de81439742d468bea0f03a",
-        linkLabel: "View Case Study"
-    },
-    {
-        type: "Design System Study",
-        title: "TEA&FLOW",
-        category: "Brand Analysis / Component Design",
-        description: "기존 브랜드의 디자인 규칙을 이해하기 위해 상품 카드의 타이포그래피, 간격과 정보 구조를 분석했습니다. 확인한 규칙을 바탕으로 재사용 가능한 컴포넌트를 제작하고 여러 상품에 적용했습니다.",
-        image: "./img/portfolio_study_03.jpg",
-        alt: "TEA&FLOW 상품 카드 구조 분석 및 컴포넌트 적용 화면",
-        link: "https://app.notion.com/p/42706f4560de81239160d81ae407bf17",
-        linkLabel: "View Design Study"
-    }
-];
+        {
+            type: "Visual Study",
+            title: "Personal Portfolio",
+            category: "Typography / Editorial Layout",
+            description: "산세리프 중심의 기존 화면에서 느낀 단조로움을 개선하기 위해 명조체, 비대칭 여백, 타이포그래피 위계를 탐색하고 포트폴리오의 시각적 표현을 다듬었습니다.",
+            image: "./img/portfolio_study_02.jpg",
+            alt: "개인 포트폴리오 디자인 개선 후 화면",
+            link: "https://app.notion.com/p/42206f4560de8196b2a9daaff6b45dfe",
+            linkLabel: "View Design Process"
+        },
+        {
+            type: "Development Study",
+            title: "Hospital CMS",
+            category: "PHP / MySQL / Gnuboard5",
+            description: "기존 HTML 병원 홈페이지에 그누보드5를 적용해 공지사항을 관리자 화면에서 관리할 수 있도록 구현했습니다. 낯선 기술을 학습하고 게시판 연동과 서버 배포 과정에서 발생한 오류를 해결한 과정을 정리했습니다.",
+            image: "./img/portfolio_study_01.jpg",
+            alt: "선수촌병원 게시판 CMS 연동 화면",
+            link: "https://app.notion.com/p/41506f4560de81439742d468bea0f03a",
+            linkLabel: "View Case Study"
+        },
+        {
+            type: "Design System Study",
+            title: "TEA&FLOW",
+            category: "Brand Analysis / Component Design",
+            description: "기존 브랜드의 디자인 규칙을 이해하기 위해 상품 카드의 타이포그래피, 간격과 정보 구조를 분석했습니다. 확인한 규칙을 바탕으로 재사용 가능한 컴포넌트를 제작하고 여러 상품에 적용했습니다.",
+            image: "./img/portfolio_study_03.jpg",
+            alt: "TEA&FLOW 상품 카드 구조 분석 및 컴포넌트 적용 화면",
+            link: "https://app.notion.com/p/42706f4560de81239160d81ae407bf17",
+            linkLabel: "View Design Study"
+        }
+    ];
 
     const renderStudy = (study, index) => `
         <details class="mini_study" name="mini_studies" ${index === 0 ? "open" : ""}>
