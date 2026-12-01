@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                     ${project.sub_title ? `<p class="project_subtitle">${escapeHTML(project.sub_title)}</p>` : ""}
                     ${roleInfo}
                     <div class="ai_info">
-                        ${textRow("AI 사용 여부 / 빈도 :", project.ai)}
+                        ${textRow("AI 사용 활용 :", project.ai)}
                         ${breakdown}
                         <p><span>사용 스킬 :</span> ${skills}</p>
                     </div>
